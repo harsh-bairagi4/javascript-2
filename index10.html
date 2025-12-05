@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+</head>
+<body>
+    <script>
+        function generatePassword(length, includeUpperCase, includeLowerCase, includeNumbers, includeSymbols){
+
+            const lowercasechars = "abcdefghijklmnopqrstuvwxyz";
+            const uppercasechars = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+            const numbers = "0123456789";
+            const symbols = "!@#$%^&*()_-+=";
+
+            let allowedchars = "";
+            let password = "";
+
+            allowedchars += includeLowerCase ? lowercasechars : "";
+            allowedchars += includeUpperCase ? uppercasechars : "";
+            allowedchars += includeNumbers ? numbers : "";
+            allowedchars += includeSymbols ? symbols : "";
+
+            if(length<=0){
+                return "Password should contain at least 1 character";
+            }
+            if(allowedchars.length < 0){
+                return "Password should contain at least 1 character";
+            }
+            for(let i = 0; i < length; i++){
+                const randomIndex = Math.floor(Math.random() * allowedchars.length);
+                password += allowedchars[randomIndex]
+            }
+            
+
+            return password;
+        }
+
+        const passwordLength = 10;
+        const includeUpperCase = true;
+        const includeLowerCase = true;
+        const includeNumbers = true;
+        const includeSymbols = true;
+
+        const password = generatePassword(passwordLength, includeUpperCase, includeLowerCase, includeNumbers, includeSymbols);
+        console.log(`Generated Password: ${password}`);
+
+
+
+
+    </script>
+</body>
+</html>

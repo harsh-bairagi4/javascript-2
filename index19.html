@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slide Effect</title>
+    <style>
+        .slider{
+            position: relative;
+            width: 100%;
+            margin: auto;
+            overflow: hidden;
+        }
+        .slider img{
+            width: 100%;
+            height: 100vh;
+            display: none;
+        }
+        img.displaySlide{
+            display: block;
+            animation-name: fade;
+            animation-duration: 1.5s;
+        }
+        .slider button{
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 2rem;
+            color: white;
+            cursor: pointer;
+            border: none;
+            background-color: hsla(0, 0%, 0%, 0.5);
+        }
+        .prev{
+            left: 0;
+        }
+        .next{
+            right: 0;
+        }
+        @keyframes fade {
+            from {opacity: .5}
+            to {opacity: 1}
+        }
+    </style>
+</head>
+<body>
+    <div class="slider">
+        <div class="slides">
+            <img class="slide" src="car1.webp" alt="Image #1">
+            <img class="slide" src="car2.webp" alt="Image #2">
+            <img class="slide" src="car33.webp" alt="Image #3">
+        </div>
+        <button class="prev" onclick="prevSlide()">&#10094</button>
+        <button class="next" onclick="nextSlide()">&#10095</button>
+    </div>
+    <script src="script19.js"></script>
+</body>
+</html>

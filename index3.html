@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter Program</title>
+    <link rel="stylesheet" href="style3.css">
+</head>
+<style>
+    #counter{
+    display: block;
+    text-align: center;
+    font-size: 10rem;
+    font-family: Helvetica;
+}
+#container{
+    text-align: center;
+}
+.button{
+    font-size: 1.5rem;
+    padding: 10px 20px;
+    color: white;
+    background-color: hsl(214, 100%, 74%);
+    border-radius: 5px;
+    transition: background-color 0.25s;
+    cursor: pointer;
+}
+.button:hover{
+    background-color: hsl(214, 100%, 56%);
+}
+</style>
+<body>
+    <label id="counter">0</label>
+    <div id="container">
+
+        <button class="button" id="decrease">Decrease</button>
+        <button class="button" id="reset">Reset</button>
+        <button class="button" id="increase">Increase</button>
+
+    </div>
+    <script src="script3.js"></script>
+</body>
+</html>
